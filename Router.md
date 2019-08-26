@@ -21,12 +21,12 @@ MaterialPageRoute({
 - barrierColor → [Color](/classes/Color)
 - barrierDismissible → bool
 - transitionDuration → Duration
-- animation → Animation<double>
+- animation → Animation\<double>
 - controller → AnimationController
 - canPop → bool
-- popped → Future<T>
+- popped → Future\<T>
 - finishedWhenPopped → bool
-- completed → Future<T>
+- completed → Future\<T>
 - currentResult → T
 - isActive → bool
 - isCurrent → bool
@@ -34,26 +34,28 @@ MaterialPageRoute({
 - navigator → NavigatorState
 - offstage ↔ bool
 - opaque → bool
-- overlayEntries → List<OverlayEntry>
-- secondaryAnimation → Animation<double>
+- overlayEntries → List\<OverlayEntry>
+- secondaryAnimation → Animation\<double>
 - semanticsDismissible → bool
 - subtreeContext → BuildContext
 - willHandlePopInternally → bool
 
 方法
-- buildPage(BuildContext context, Animation<double> animation, Animation<double> secondaryAnimation) → Widget
-- buildTransitions(BuildContext context, Animation<double> animation, Animation<double> secondaryAnimation, Widget child) → Widget
+
+- buildPage(BuildContext context, Animation\<double> animation, Animation\<double> secondaryAnimation) → Widget
+- buildTransitions(BuildContext context, Animation\<double> animation, Animation\<double> secondaryAnimation, Widget child) → Widget
 - canTransitionFrom(TransitionRoute previousRoute) → bool
 - canTransitionTo(TransitionRoute nextRoute) → bool
 
 继承方法
+
 - addLocalHistoryEntry(LocalHistoryEntry entry) → void
 - addScopedWillPopCallback(WillPopCallback callback) → void
 - changedExternalState() → void
 - changedInternalState() → void
-- createAnimation() → Animation<double>
+- createAnimation() → Animation\<double>
 - createAnimationController() → AnimationController
-- createOverlayEntries() → Iterable<OverlayEntry>
+- createOverlayEntries() → Iterable\<OverlayEntry>
 - didChangeNext(Route nextRoute) → void
 - didChangePrevious(Route previousRoute) → void
 - didComplete(T result) → void
@@ -66,5 +68,4 @@ MaterialPageRoute({
 - removeLocalHistoryEntry(LocalHistoryEntry entry) → void
 - removeScopedWillPopCallback(WillPopCallback callback) → void
 - setState(VoidCallback fn) → void
-- willPop() → Future<RoutePopDisposition>
-- 
+- willPop() → Future\<RoutePopDisposition>

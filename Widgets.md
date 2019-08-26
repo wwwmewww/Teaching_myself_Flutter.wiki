@@ -8,6 +8,8 @@
 
 #### [Offstage](Widgets/Offstage) 后台绘制
 
+#### [Center](Widgets/Center) 居中对齐
+
 ### 布局
 
 ### 框架
