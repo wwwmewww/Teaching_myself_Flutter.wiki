@@ -2,13 +2,13 @@
 
 ## 部件
 
-### [Image](/widgets/Image)
+### [Image](Image)
 
 ## 样式容器
 
-### [Offstage](widgets/Offstage) 后台绘制
+### [Offstage](Offstage) 后台绘制
 
-### [Center](widgets/Center) 居中对齐
+### [Center](Center) 居中对齐
 
 ## 布局容器
 
