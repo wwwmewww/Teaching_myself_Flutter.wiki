@@ -84,7 +84,7 @@ MaterialApp({
   *是否打开光栅缓存图像的检查板*
 - checkerboardOffscreenLayers → bool  
   *是否打开渲染到屏幕外位图的图层检查板*
-- showSemanticsDebugger → bool
+- showSemanticsDebugger → bool  
   *是否显示框架可访问性信息的遮罩层*
 - debugShowCheckedModeBanner → bool  
   *是否在右上角显示 DEBUG*
