@@ -2,8 +2,6 @@
 
 [参考](https://api.flutter.dev/flutter/painting/Alignment-class.html)
 
-矩形内的一个点
-
 ## 继承关系
 
 > Object > AlignmentGeometry > Alignment
@@ -57,15 +55,15 @@ Alignment(double x, double y)
   *相加*
 - alongOffset(Offset other) → Offset  
   *返回该分数在给定偏移量方向上的偏移量*
-- alongSize(Size other) → Offset
+- alongSize(Size other) → Offset  
   *返回此分数在给定大小(size)内的偏移量*
-- inscribe(Size size, Rect rect) → Rect
+- inscribe(Size size, Rect rect) → Rect  
   *返回给定大小(size)的矩形，按此对齐方式在给定矩形内对齐*
-- resolve(TextDirection direction) → Alignment
+- resolve(TextDirection direction) → Alignment  
   *转换成 Alignment*
-- toString() → String
-- withinRect(Rect rect) → Offset
+- withinRect(Rect rect) → Offset  
   *返回给定矩形内此分数的点*
+- toString() → String
 
 ## 静态方法
 
