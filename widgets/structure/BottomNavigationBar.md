@@ -165,4 +165,82 @@ class _MyStatefulWidgetState extends State<MyStatefulWidget> {
     );
   }
 }
+
+//例2
+import 'package:flutter/material.dart';
+import '../widgets/main_page/match_screen.dart';
+import '../widgets/main_page/news_screen.dart';
+import '../widgets/main_page/live_screen.dart';
+import '../widgets/main_page/shop_screen.dart';
+
+class MainPage extends StatefulWidget {
+  MainPage({Key key}) : super(key: key);
+
+  @override
+  _MainPageState createState() => _MainPageState();
+}
+
+class _MainPageState extends State<MainPage> {
+  final _bottomNavigationColor = Colors.blue;
+  int _currentIndex = 0;
+  var _controller = PageController(initialPage: 0);
+  List<Widget> list = List();
+
+  // @override
+  // void initState() {
+  //   super.initState();
+  // }
+
+  @override
+  void dispose() {
+    super.dispose();
+    _controller.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      body: PageView(
+        controller: _controller,
+        children: <Widget>[
+          MatchScreen(),
+          NewsScreen(),
+          LiveScreen(),
+          ShopScreen()
+        ],
+        physics: NeverScrollableScrollPhysics(),
+      ),
+      bottomNavigationBar: BottomNavigationBar(
+        items: [
+          BottomNavigationBarItem(
+              icon: Icon(Icons.home, color: _bottomNavigationColor),
+              title:
+                  Text("比赛", style: TextStyle(color: _bottomNavigationColor))),
+          BottomNavigationBarItem(
+              icon: Icon(Icons.home, color: _bottomNavigationColor),
+              title:
+                  Text("新闻", style: TextStyle(color: _bottomNavigationColor))),
+          BottomNavigationBarItem(
+              icon: Icon(Icons.home, color: _bottomNavigationColor),
+              title:
+                  Text("直播", style: TextStyle(color: _bottomNavigationColor))),
+          BottomNavigationBarItem(
+              icon: Icon(Icons.home, color: _bottomNavigationColor),
+              title:
+                  Text("商城", style: TextStyle(color: _bottomNavigationColor))),
+        ],
+        currentIndex: _currentIndex,
+        onTap: (index) {
+          // _controller.jumpToPage(index);
+          _controller.animateToPage(index, duration: Duration(milliseconds: 500), curve: Curves.fastOutSlowIn);
+          setState(() {
+            _currentIndex = index;
+          });
+        },
+        type: BottomNavigationBarType.fixed,
+      ),
+    );
+  }
+}
+
 ```
